@@ -1,0 +1,8 @@
+Program started
+Input error: expected integer number
+Input error: expected integer number
+Input error: expected integer number
+Input error: expected integer number
+Input error: expected integer number
+Input error: expected integer number
+Input error: expected integer number
